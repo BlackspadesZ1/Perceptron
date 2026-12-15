@@ -1,0 +1,6 @@
+streamlit==1.41.1
+numpy
+pandas
+scikit-learn
+tensorflow-cpu==2.15.1
+jupyter-server-proxy
